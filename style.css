@@ -1,0 +1,103 @@
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Page Background ===== */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    font-family: Arial, sans-serif;
+}
+
+/* ===== Parent Div ===== */
+.parent-div {
+    width: 500px;
+    padding: 20px 30px;
+    background-color: white; /* আলাদা background */
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== Title ===== */
+.title-text {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 10px 10px 0 0;
+    background-color: rgb(253, 155, 8);
+    color: white;
+}
+
+/* ===== Bill Amount ===== */
+.bill-Amount-div, .bill-percentage-div {
+    margin-top: 28px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#billAmount {
+    height: 30px;
+    padding: 0 5px;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-left: 10px;
+}
+#billPercentage{
+    width: 143px;
+    height: 30px;
+    padding: 0 5px;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+/* ===== Error Message ===== */
+#errorMSG {
+    color: red;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* ===== Tip & Total Amount ===== */
+.tip-Amount-div, .total-Amount-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.tip-amount-text, .total-amount-text {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#tipAmountResult, #totalAmountResult {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* ===== Button ===== */
+.button {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 8px 15px;
+    cursor: pointer;
+    margin: 40px auto 0 auto;
+    display: block;
+    background-color: rgb(236, 183, 6);
+    border: none;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.button:hover {
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    transform: translateY(2px);
+}
