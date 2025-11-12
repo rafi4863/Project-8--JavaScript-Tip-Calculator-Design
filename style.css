@@ -101,3 +101,32 @@ body {
     box-shadow: 0 0 15px rgba(0,0,0,0.4);
     transform: translateY(2px);
 }
+
+
+
+
+/* ===== Responsive Media Queries ===== */
+
+/* Tablets */
+@media (max-width: 768px) {
+    .title-text { font-size: 28px; }
+    .bill-Amount-div,
+    .bill-percentage-div { font-size: 20px; }
+    #billAmount, #billPercentage { font-size: 16px; }
+    .tip-amount-text, .total-amount-text { font-size: 20px; }
+    #tipAmountResult, #totalAmountResult { font-size: 20px; }
+    .button { font-size: 18px; padding: 8px 16px; }
+}
+
+/* Mobiles */
+@media (max-width: 480px) {
+    .title-text { font-size: 24px; padding: 6px 0; }
+    .bill-Amount-div,
+    .bill-percentage-div { font-size: 18px; flex-direction: column; align-items: flex-start; }
+    #billAmount, #billPercentage { width: 100%; margin-top: 8px; }
+    .tip-amount-text, .total-amount-text { font-size: 18px; width: 100%; margin-bottom: 5px; }
+    #tipAmountResult, #totalAmountResult { font-size: 18px; width: 100%; text-align: right; }
+    .button { font-size: 16px; padding: 8px 12px; }
+    .parent-div { padding: 15px 20px; }
+}
+
